@@ -1,0 +1,4 @@
+$ python test_seats.py
+Tests passed
+$ python test_model.py
+Tests passed

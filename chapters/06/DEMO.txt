@@ -1,0 +1,6 @@
+$ python prices.py
+Matinee 66
+Evening 73
+$ python quotes.py
+Discount 5
+Cash 139

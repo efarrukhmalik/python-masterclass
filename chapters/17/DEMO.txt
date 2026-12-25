@@ -1,0 +1,7 @@
+$ python save_one.py
+Saved A1
+$ python read_one.py
+('A1', 'M', 4, 3, 0, 'Lee, Sam', 66)
+None
+$ python test_storage.py
+Tests passed

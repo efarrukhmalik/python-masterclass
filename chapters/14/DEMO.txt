@@ -1,0 +1,15 @@
+$ python close_day.py
+1 A1 accepted
+2 B1 accepted
+3 A1 repeat
+4 A1 conflict
+5 B2 capacity
+6 A2 accepted
+7 C1 number
+8 C2 voucher
+9 C3 count
+M 8 seats $72
+E 8 seats $73
+Day $145
+$ python verify_day.py
+Matches True

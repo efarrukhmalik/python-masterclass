@@ -1,0 +1,5 @@
+print("Lantern Hall")
+print("Adults", 4 * 12)
+print("Children", 3 * 6)
+print("Total dollars", 4 * 12 + 3 * 6)
+print("Thank you!")

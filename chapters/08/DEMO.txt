@@ -1,0 +1,7 @@
+$ python bookings.py
+M A1 7
+E B1 8
+$ python door.py
+A1 7
+A2 1
+Seats 8

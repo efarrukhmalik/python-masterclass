@@ -1,0 +1,7 @@
+$ python audit_ids.py
+Accepted A1
+Accepted B1
+Accepted A2
+Repeat A1
+Conflict A1
+A1 adults 4

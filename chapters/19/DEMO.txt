@@ -1,0 +1,21 @@
+$ python desk.py init
+Desk ready
+$ python desk.py book A1 M 4 3
+A1 accepted
+$ python desk.py book A2 M 0 1
+A2 accepted
+$ python desk.py book A2 M 0 1
+A2 repeat
+$ python desk.py book A3 M 0 1
+A3 capacity
+Expected exit status 1
+$ python desk.py book B1 E 5 3 --voucher
+B1 accepted
+$ python desk.py list
+A1 M 7
+A2 M 1
+B1 E 8
+$ python desk.py report
+M 8 seats $72
+E 8 seats $73
+Day $145

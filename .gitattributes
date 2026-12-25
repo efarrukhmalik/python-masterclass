@@ -1,0 +1,7 @@
+* text=auto
+chapters/** -text
+recipes/** -text
+run_chapter.py -text
+test_integration.py -text
+*.bat text eol=crlf
+*.command text eol=lf

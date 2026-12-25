@@ -1,0 +1,15 @@
+$ python last_seat.py
+A1 accepted
+A2 accepted
+A2 repeat
+A3 capacity
+(8, 72)
+$ python rollback_trial.py
+accepted
+Trial accepted
+practice stop
+None
+(7, 66)
+accepted
+(8, 72)
+(0, 0)

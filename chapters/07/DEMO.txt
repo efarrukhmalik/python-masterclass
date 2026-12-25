@@ -1,0 +1,6 @@
+$ python console_desk.py
+Replies in order  four 4 3 n 5 3 y q
+Adults? Use a whole number.
+Adults? Children? Voucher? Due 66
+Adults? Children? Voucher? Due 73
+Adults? Desk closed

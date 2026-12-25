@@ -1,0 +1,7 @@
+$ python quote.py
+Quote 25
+$ python preview.py
+M 7 seats $66
+E 0 seats $0
+$ python import_check.py
+Ready

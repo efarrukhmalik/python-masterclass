@@ -1,0 +1,19 @@
+$ python queue_seats.py
+Admit 3
+Free 5
+Decline 6
+Free 5
+Admit 2
+Free 3
+Seated 5
+$ python full_house.py
+Admit 3
+Free 5
+Decline 6
+Free 5
+Admit 2
+Free 3
+Admit 3
+Free 0
+Seated 8
+Parties declined 1

@@ -1,0 +1,19 @@
+$ python export_day.py
+M 8 72
+E 8 73
+Accepted ['A1', 'B1', 'A2']
+A1 repeat
+A1 conflict
+B2 capacity
+C1 number
+C2 voucher
+C3 count
+Decisions 3 3 3
+Rows 9 9
+Balanced True
+Guests 16
+Dollars 145
+run_01
+$ python check_day.py
+CSV True 145
+JSON True 145

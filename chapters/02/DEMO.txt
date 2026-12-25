@@ -1,0 +1,12 @@
+$ python named.py
+Lantern Hall Matinee
+Adults 48
+Children 18
+Total dollars 66
+$ python named_evening.py
+Lantern Hall Evening
+Adults 60
+Children 18
+Total dollars 78
+Voucher 5
+Due 73

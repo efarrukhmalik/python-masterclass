@@ -1,0 +1,50 @@
+$ python -m unittest test_model test_storage
+Tests passed
+$ python replay.py
+1 A1 accepted
+2 B1 accepted
+3 A1 repeat
+4 A1 conflict
+5 B2 capacity
+6 A2 accepted
+7 C1 number
+8 C2 voucher
+9 C3 count
+M 8 seats $72
+E 8 seats $73
+Day $145
+Matches True
+$ python desk.py --db history_01/hall.db list
+A1 M 7
+A2 M 1
+B1 E 8
+$ python desk.py --db history_01/hall.db report
+M 8 seats $72
+E 8 seats $73
+Day $145
+$ python compare_copy.py
+Same last line True
+10 M 8 seats $72 became M 8 seats $67
+11 E 8 seats $73 became E 8 seats $78
+$ python desk.py --db demo.db init
+Desk ready
+$ python desk.py --db demo.db book D1 M 4 3
+D1 accepted
+$ python desk.py --db demo.db book D2 M 0 1
+D2 accepted
+$ python desk.py --db demo.db book D2 M 0 1
+D2 repeat
+$ python desk.py --db demo.db book D3 M 0 1
+D3 capacity
+Expected exit status 1
+$ python desk.py --db demo.db list
+D1 M 7
+D2 M 1
+$ python desk.py --db demo.db report
+M 8 seats $72
+E 0 seats $0
+Day $72
+$ python audit.py
+Bookings 3
+Guests 16
+Dollars 145

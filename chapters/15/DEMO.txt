@@ -1,0 +1,8 @@
+$ python demo.py
+A1 True 66
+B1 True 73
+$ python room_trial.py
+0 True
+5 True
+6 False
+8 False

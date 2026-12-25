@@ -1,0 +1,17 @@
+$ python checked_seats.py
+Replies in order  4 3
+Adults? Children? Admit 7
+Ticket dollars 66
+$ python checked_seats.py
+Replies in order  5 3
+Adults? Children? Admit 8
+Ticket dollars 78
+$ python checked_seats.py
+Replies in order  6 3
+Adults? Children? Too many guests
+$ python checked_seats.py
+Replies in order  0 0
+Adults? Children? Empty group
+$ python checked_seats.py
+Replies in order  -1 3
+Adults? Children? Invalid count

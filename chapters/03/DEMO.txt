@@ -1,0 +1,8 @@
+$ python desk.py
+Replies in order  4 3
+Adults? Children? Guests 7
+Ticket dollars 66
+$ python desk_line.py
+Replies in order  5 3
+Adults? Children? Lantern Hall  Guests 8  $78
+Adults 5   Children 3

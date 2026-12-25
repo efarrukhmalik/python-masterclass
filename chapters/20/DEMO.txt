@@ -1,0 +1,12 @@
+$ python probe.py
+Check the CSV quotes.
+$ python recover.py
+Check the CSV quotes.
+Before (0, 0)
+input quoting
+False
+1 A1 accepted
+2 A2 accepted
+M 8 seats $72
+E 0 seats $0
+Day $72

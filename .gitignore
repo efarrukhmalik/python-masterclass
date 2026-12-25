@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.log
+practice_*/
+history_*/
+run_[0-9]*/
+result.txt
+.DS_Store

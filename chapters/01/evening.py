@@ -1,0 +1,6 @@
+print("Lantern Hall Evening")
+print("Adults", 5 * 12)
+print("Children", 3 * 6)
+print("Group voucher", 5)
+print("Total dollars", 5 * 12 + 3 * 6 - 5)
+print("Thank you!")

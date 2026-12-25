@@ -1,0 +1,13 @@
+$ python receipt.py
+Lantern Hall
+Adults 48
+Children 18
+Total dollars 66
+Thank you!
+$ python evening.py
+Lantern Hall Evening
+Adults 60
+Children 18
+Group voucher 5
+Total dollars 73
+Thank you!

@@ -1,0 +1,31 @@
+$ python closing.py
+M 8 72
+E 8 73
+Accepted ['A1', 'B1', 'A2']
+A1 repeat
+A1 conflict
+B2 capacity
+C1 number
+C2 voucher
+C3 count
+Decisions 3 3 3
+Rows 9 9
+Balanced True
+Guests 16
+Dollars 145
+$ python boundary.py
+M 7 66
+E 8 73
+Accepted ['A1', 'B1']
+A1 repeat
+A1 conflict
+B2 capacity
+A2 capacity
+C1 number
+C2 voucher
+C3 count
+Decisions 2 4 3
+Rows 9 9
+Balanced True
+Guests 15
+Dollars 139
